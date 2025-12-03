@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <table>
+            <tr>
+                <th>Sr no.</th>
+                <th>Player name</th>
+                <th>Score</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Virat Kohli</td>
+                <td>400</td>
+            </tr>
+        </table>
+    </div>
+    <div>
+        <form action="form.php">
+            Name: <input type="text" placeholder="please enter your full name">
+            <br>
+            Gender : 
+            <label for="male"><input type="radio" name="gender" id="male">Male</label>
+            <label for="female"><input type="radio" name="gender" id="female">Female</label>
+            <br>
+            <label for="subject">Subjects:</label>
+            <label for="maths">
+                <input type="checkbox" name="subject" id="maths">Maths
+            </label>
+            <label for="english">
+                <input type="checkbox" name="subject" id="english">English
+            </label>
+            <label for="history">
+                <input type="checkbox" name="subject" id="history">history
+            </label>
+            <label for="Marathi">
+                <input type="checkbox" name="subject" id="Marathi">Marathi
+            </label>
+            <!-- for label for used variables used in same variable to id for checkbox -->
+            <br>
+            <label for="classroom">Class</label>
+            <select name="classroom" id="classid">
+                <option value=""></option>
+                <option value="first">First</option>
+                <option value="second">Second</option>
+                <option value="third">Third</option>
+                <option value="fourth">Fourth</option>
+            </select>
+            <br>
+            <!-- <iframe width="1351" height="480" src="https://www.youtube.com/embed/BsDoLVMnmZs"  allowfullscreen></iframe> -->
+        </form>
+    </div>
+</body>
+</html>
